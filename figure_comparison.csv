@@ -1,0 +1,9 @@
+panel,group,plotted_dots,file_values,file_values_with_dot,reproduced_cells,reproduced_cells_with_dot,dots_without_file_value,max_abs_diff_um2,tolerance_um2,file_mean,plotted_bar_top,file_mean_minus_sem,plotted_lower_cap,file_mean_plus_sem,plotted_upper_cap
+Fig. 5G,Basal WT,77,77,77,0,0,0,0.0025,0.003,0.1939,0.1925,0.1868,0.1850,0.2009,0.2000
+Fig. 5G,Basal C9orf72 KO,77,77,77,0,0,0,0.0025,0.003,0.1954,0.1951,0.1887,0.1875,0.2021,0.2000
+Fig. 5G,Basal Smcr8 KO,77,77,77,0,0,0,0.0025,0.003,0.1874,0.1850,0.1786,0.1775,0.1961,0.1951
+Fig. 5G,Basal dKO,77,77,77,0,0,0,0.0020,0.003,0.1890,0.1875,0.1833,0.1825,0.1947,0.1925
+Fig. 5G,LLOMe WT,60,60,60,50,50,0,0.0025,0.003,0.7789,0.7776,0.7232,0.7225,0.8347,0.8325
+Fig. 5G,LLOMe C9orf72 KO,62,62,62,49,49,0,0.0025,0.003,0.9682,0.9676,0.9108,0.9100,1.0256,1.0250
+Fig. 5G,LLOMe Smcr8 KO,63,63,63,0,0,0,0.0020,0.003,1.0105,1.0100,0.9490,0.9475,1.0719,1.0700
+Fig. 5G,LLOMe dKO,60,60,60,0,0,0,0.0025,0.003,1.0354,1.0351,0.9727,0.9725,1.0980,1.0976
