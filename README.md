@@ -5,7 +5,7 @@
 - 99 of the 122 lysosome areas of the LLOMe-treated WT and C9orf72 KO groups in the Fig. 5 source data (`5G.xlsx`, cells G4:G53 and H4:H53 except H39) are reproduced exactly by R's `set.seed(6); rnorm()`.
 - Recipe: WT = `rnorm(500, 0.5, 0.6)`, C9orf72 KO = the next `rnorm(52, 1.03432, 0.7)`; in each, draws of 0.2 or less are dropped, the first 50 kept and cut to three decimals.
 - The paper presents these values as per-lysosome measurements from electron micrographs ("Each dot represents a single lysosome"), plots them in Fig. 5G and tests WT against C9orf72 KO (P = 0.0197). It says nothing about simulated or generated values.
-- Fig. 5G in the article PDF plots all 553 values of `5G.xlsx` point for point (largest difference 0.0025 μm²), and all six P values in the sheet equal a Student's t test on the file's columns.
+- Fig. 5G in the article PDF plots all 553 values of `5G.xlsx` point for point (largest difference 0.0025 μm²), and all six P values in the sheet equal a Student's t test on the file's columns, cut to four decimals.
 - Cell H39 is exactly 1.000 lower than its generated value. The other 22 cells of these two columns, and the six other groups of the panel, are not reproduced.
 
 ## Paper
